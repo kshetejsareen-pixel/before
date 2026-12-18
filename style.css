@@ -242,4 +242,4 @@ html:not(.motion) .rv img{width:100%;height:auto}
  .motion .tod{top:calc(11svh + 3*15vw*.9 + 9px)}
 }
 .edge{display:none}
-@media (max-width:820px){.motion .edge{display:block;position:fixed;left:0;right:0;height:5px;z-index:19}.motion .et{top:0}.motion .eb{bottom:0}}
+@media (max-width:820px){/* Safari reads these for the colour of its bars. It ignores anything 10px or thinner; background-clip:text keeps them invisible */.motion .edge{display:block;position:fixed;left:0;right:0;height:14px;z-index:19;-webkit-background-clip:text;background-clip:text;pointer-events:none}.motion .et{top:0;z-index:30}.motion .eb{bottom:0}}
